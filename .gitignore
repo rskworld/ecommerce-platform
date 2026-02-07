@@ -1,0 +1,14 @@
+# E-commerce Platform - rskworld.in | Year: 2026
+# Ignore uploaded product images (keep folder via .gitkeep)
+uploads/*
+!uploads/.gitkeep
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+# Env / config with secrets (if you add later)
+.env
+.env.local
+config/local.php
